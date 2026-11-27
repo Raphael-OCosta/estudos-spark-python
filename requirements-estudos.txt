@@ -1,0 +1,9 @@
+ipykernel
+pip
+pyspark==3.5.5
+pandas
+pyarrow
+numpy
+matplotlib
+nbclient
+nbformat
